@@ -21,7 +21,7 @@
 
 4. Run the following command to execute the program and sort names from a file:
 
-`dotnet run -- ./unsorted-names-list.txt`
+`name-sorter ./unsorted-names-list.txt`
 
 Replace ./unsorted-names-list.txt with the path to your input file.
 
